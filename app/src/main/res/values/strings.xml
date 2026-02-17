@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WatchYou</string>
+    <string name="notification_channel_name">WatchYou Streaming</string>
+    <string name="notification_channel_desc">Foreground capture and streaming status</string>
+    <string name="notification_title">WatchYou server is running</string>
+    <string name="notification_text">Screen sharing and signaling are active.</string>
+</resources>
